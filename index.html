@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>TileFinder — Références carrelage</title>
+  <meta name="description" content="Retrouvez rapidement les références de carrelage des grands fabricants, depuis votre téléphone.">
+  <meta name="theme-color" content="#0f766e">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header-top">
+      <h1 class="logo">Tile<span>Finder</span></h1>
+      <button id="installBtn" class="install-btn" hidden>Installer</button>
+    </div>
+    <div class="search-wrap">
+      <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 1 0-.7.7l.27.28v.79l5 4.99L20.49 19zm-6 0A4.5 4.5 0 1 1 14 9.5 4.5 4.5 0 0 1 9.5 14"/></svg>
+      <input id="q" type="search" inputmode="search" placeholder="Référence, nom, gamme, marque…" autocomplete="off" autocapitalize="off" spellcheck="false">
+      <button id="clearBtn" class="clear-btn" hidden aria-label="Effacer">&times;</button>
+    </div>
+    <div class="filters" id="filters">
+      <select id="f-matiere" aria-label="Matière"><option value="">Matière</option></select>
+      <select id="f-couleur" aria-label="Couleur"><option value="">Couleur</option></select>
+      <select id="f-format" aria-label="Format"><option value="">Format</option></select>
+      <select id="f-finition" aria-label="Finition"><option value="">Finition</option></select>
+      <select id="f-usage" aria-label="Usage"><option value="">Usage</option></select>
+      <select id="f-marque" aria-label="Marque"><option value="">Marque</option></select>
+    </div>
+    <div class="toolbar">
+      <span id="count" class="count">…</span>
+      <button id="resetBtn" class="reset-btn" hidden>Réinitialiser</button>
+    </div>
+  </header>
+
+  <main>
+    <div id="results" class="results" role="list"></div>
+    <div id="empty" class="empty" hidden>
+      <p><strong>Aucune référence trouvée.</strong></p>
+      <p>Essayez d'élargir vos filtres ou de chercher par marque.</p>
+      <button id="emptyReset" class="btn-primary">Voir toutes les références</button>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>Catalogue de démarrage indicatif — vérifiez toujours la référence auprès du fabricant.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

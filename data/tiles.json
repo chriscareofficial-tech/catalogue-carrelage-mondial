@@ -1,0 +1,99 @@
+[
+  {"ref": "Grande Marble Look — Statuario", "marque": "Marazzi", "gamme": "Grande Marble Look", "matiere": "grès cérame", "couleur": "blanc veiné", "format": "120x260", "finition": "poli", "usage": "sol et mur", "url": "https://www.marazzi.fr"},
+  {"ref": "Grande Marble Look — Prestigio", "marque": "Marazzi", "gamme": "Grande Marble Look", "matiere": "grès cérame", "couleur": "gris clair", "format": "120x120", "finition": "lappato", "usage": "sol et mur", "url": "https://www.marazzi.fr"},
+  {"ref": "Memento — Vulcano", "marque": "Marazzi", "gamme": "Memento", "matiere": "grès cérame", "couleur": "gris foncé", "format": "75x75", "finition": "mat", "usage": "sol et mur", "url": "https://www.marazzi.fr"},
+  {"ref": "Memento — Argento", "marque": "Marazzi", "gamme": "Memento", "matiere": "grès cérame", "couleur": "gris", "format": "75x75", "finition": "mat", "usage": "sol et mur", "url": "https://www.marazzi.fr"},
+  {"ref": "Stream — Grey", "marque": "Marazzi", "gamme": "Stream", "matiere": "grès cérame", "couleur": "gris", "format": "30x60", "finition": "mat", "usage": "sol intérieur/extérieur", "url": "https://www.marazzi.fr"},
+  {"ref": "Mystone — Gris Fleury", "marque": "Marazzi", "gamme": "Mystone", "matiere": "grès cérame", "couleur": "gris", "format": "60x90", "finition": "structuré", "usage": "sol et mur", "url": "https://www.marazzi.fr"},
+  {"ref": "Mystone — Bilbao", "marque": "Marazzi", "gamme": "Mystone", "matiere": "grès cérame", "couleur": "beige", "format": "60x120", "finition": "mat", "usage": "sol et mur", "url": "https://www.marazzi.fr"},
+  {"ref": "Stefania — Bianco", "marque": "Marazzi", "gamme": "Stefania", "matiere": "grès cérame", "couleur": "blanc", "format": "30x60", "finition": "brillant", "usage": "sol et mur", "url": "https://www.marazzi.fr"},
+  {"ref": "Clays — Terra", "marque": "Marazzi", "gamme": "Clays", "matiere": "grès cérame", "couleur": "terracotta", "format": "60x60", "finition": "mat", "usage": "sol et mur", "url": "https://www.marazzi.fr"},
+  {"ref": "Evolutionmarble — Calacatta", "marque": "Marazzi", "gamme": "Evolutionmarble", "matiere": "grès cérame", "couleur": "blanc veiné", "format": "120x120", "finition": "poli", "usage": "sol et mur", "url": "https://www.marazzi.fr"},
+  {"ref": "Crogiolo — Neutra Bianco", "marque": "Marazzi", "gamme": "Crogiolo", "matiere": "grès cérame", "couleur": "blanc", "format": "30x30", "finition": "mat", "usage": "sol et mur", "url": "https://www.marazzi.fr"},
+  {"ref": "Grande Stone Look — Grey Stone", "marque": "Marazzi", "gamme": "Grande Stone Look", "matiere": "grès cérame", "couleur": "gris", "format": "120x278", "finition": "lappato", "usage": "sol et mur", "url": "https://www.marazzi.fr"},
+
+  {"ref": "Star Wood — Nogal", "marque": "Porcelanosa", "gamme": "Star Wood", "matiere": "grès cérame", "couleur": "brun", "format": "20x120", "finition": "mat", "usage": "sol et mur", "url": "https://www.porcelanosa.com"},
+  {"ref": "Star Wood — Roble", "marque": "Porcelanosa", "gamme": "Star Wood", "matiere": "grès cérame", "couleur": "brun", "format": "20x120", "finition": "mat", "usage": "sol et mur", "url": "https://www.porcelanosa.com"},
+  {"ref": "Cuba — Blanco", "marque": "Porcelanosa", "gamme": "Cuba", "matiere": "grès cérame", "couleur": "blanc", "format": "33.3x100", "finition": "brillant", "usage": "mur", "url": "https://www.porcelanosa.com"},
+  {"ref": "Newport — Grafito", "marque": "Porcelanosa", "gamme": "Newport", "matiere": "grès cérame", "couleur": "anthracite", "format": "44.3x120", "finition": "mat", "usage": "sol et mur", "url": "https://www.porcelanosa.com"},
+  {"ref": "Manhattan — Gris", "marque": "Porcelanosa", "gamme": "Manhattan", "matiere": "grès cérame", "couleur": "gris", "format": "33.3x100", "finition": "mat", "usage": "sol et mur", "url": "https://www.porcelanosa.com"},
+  {"ref": "Nairobi — Natural", "marque": "Porcelanosa", "gamme": "Nairobi", "matiere": "grès cérame", "couleur": "beige", "format": "59.6x59.6", "finition": "mat", "usage": "sol et mur", "url": "https://www.porcelanosa.com"},
+  {"ref": "Anima — Lux", "marque": "Porcelanosa", "gamme": "Anima", "matiere": "grès cérame", "couleur": "blanc veiné", "format": "120x120", "finition": "satiné", "usage": "sol et mur", "url": "https://www.porcelanosa.com"},
+  {"ref": "Cubik — Natural", "marque": "Porcelanosa", "gamme": "Cubik", "matiere": "grès cérame", "couleur": "gris clair", "format": "44.3x120", "finition": "mat", "usage": "sol et mur", "url": "https://www.porcelanosa.com"},
+  {"ref": "Bottega Acero", "marque": "Porcelanosa", "gamme": "Bottega", "matiere": "grès cérame", "couleur": "gris foncé", "format": "33.3x100", "finition": "satiné", "usage": "mur", "url": "https://www.porcelanosa.com"},
+  {"ref": "Havana — Beige", "marque": "Porcelanosa", "gamme": "Havana", "matiere": "grès cérame", "couleur": "beige", "format": "33.3x100", "finition": "brillant", "usage": "mur", "url": "https://www.porcelanosa.com"},
+  {"ref": "Motion — Grey", "marque": "Porcelanosa", "gamme": "Motion", "matiere": "grès cérame", "couleur": "gris", "format": "59.4x59.4", "finition": "mat", "usage": "sol et mur", "url": "https://www.porcelanosa.com"},
+
+  {"ref": "Marvel — Calacatta Extra", "marque": "Atlas Concorde", "gamme": "Marvel", "matiere": "grès cérame", "couleur": "blanc veiné", "format": "120x120", "finition": "lappato", "usage": "sol et mur", "url": "https://www.atlasconcorde.com"},
+  {"ref": "Marvel — Statuario Select", "marque": "Atlas Concorde", "gamme": "Marvel", "matiere": "grès cérame", "couleur": "blanc veiné", "format": "120x260", "finition": "poli", "usage": "sol et mur", "url": "https://www.atlasconcorde.com"},
+  {"ref": "Marvel — Bronze Vein Cut", "marque": "Atlas Concorde", "gamme": "Marvel", "matiere": "grès cérame", "couleur": "beige", "format": "60x120", "finition": "lappato", "usage": "sol et mur", "url": "https://www.atlasconcorde.com"},
+  {"ref": "Boost Stone — Grey", "marque": "Atlas Concorde", "gamme": "Boost Stone", "matiere": "grès cérame", "couleur": "gris", "format": "60x120", "finition": "mat", "usage": "sol intérieur/extérieur", "url": "https://www.atlasconcorde.com"},
+  {"ref": "Impact — Ash", "marque": "Atlas Concorde", "gamme": "Impact", "matiere": "grès cérame", "couleur": "gris clair", "format": "75x75", "finition": "mat", "usage": "sol et mur", "url": "https://www.atlasconcorde.com"},
+  {"ref": "Sesame — White", "marque": "Atlas Concorde", "gamme": "Sesame", "matiere": "grès cérame", "couleur": "blanc", "format": "60x60", "finition": "mat", "usage": "sol et mur", "url": "https://www.atlasconcorde.com"},
+  {"ref": "3D Wall Design — Block White", "marque": "Atlas Concorde", "gamme": "3D Wall Design", "matiere": "grès cérame", "couleur": "blanc", "format": "60x60", "finition": "structuré", "usage": "mur", "url": "https://www.atlasconcorde.com"},
+  {"ref": "Welded — Titanium", "marque": "Atlas Concorde", "gamme": "Welded", "matiere": "grès cérame", "couleur": "gris foncé", "format": "60x120", "finition": "mat", "usage": "sol et mur", "url": "https://www.atlasconcorde.com"},
+  {"ref": "Mark — Carbon", "marque": "Atlas Concorde", "gamme": "Mark", "matiere": "grès cérame", "couleur": "anthracite", "format": "75x75", "finition": "mat", "usage": "sol et mur", "url": "https://www.atlasconcorde.com"},
+  {"ref": "Exence — Grey", "marque": "Atlas Concorde", "gamme": "Exence", "matiere": "grès cérame", "couleur": "gris", "format": "60x120", "finition": "structuré", "usage": "sol et mur", "url": "https://www.atlasconcorde.com"},
+  {"ref": "Adventure — Sandy", "marque": "Atlas Concorde", "gamme": "Adventure", "matiere": "grès cérame", "couleur": "beige", "format": "60x120", "finition": "mat", "usage": "sol et mur", "url": "https://www.atlasconcorde.com"},
+
+  {"ref": "Stone of Milano — Blaze", "marque": "Florim", "gamme": "Stone of Milano", "matiere": "grès cérame", "couleur": "gris clair", "format": "120x120", "finition": "mat", "usage": "sol et mur", "url": "https://www.florim.it"},
+  {"ref": "The Room — Brumeuse", "marque": "Florim", "gamme": "The Room", "matiere": "grès cérame", "couleur": "gris clair", "format": "60x120", "finition": "mat", "usage": "sol et mur", "url": "https://www.florim.it"},
+  {"ref": "Flooring Agorà — Grey", "marque": "Florim", "gamme": "Flooring Agorà", "matiere": "grès cérame", "couleur": "gris", "format": "60x60", "finition": "mat", "usage": "sol intérieur/extérieur", "url": "https://www.florim.it"},
+  {"ref": "Marmi Maximum — Calacatta", "marque": "Florim", "gamme": "Marmi Maximum", "matiere": "grès cérame", "couleur": "blanc veiné", "format": "160x320", "finition": "poli", "usage": "sol et mur", "url": "https://www.florim.it"},
+  {"ref": "Kerlite — Buxy", "marque": "Florim", "gamme": "Kerlite", "matiere": "grès cérame", "couleur": "beige", "format": "100x300", "finition": "mat", "usage": "sol et mur", "url": "https://www.florim.it"},
+  {"ref": "Woodslate — Brown", "marque": "Florim", "gamme": "Woodslate", "matiere": "grès cérame", "couleur": "brun", "format": "30x120", "finition": "structuré", "usage": "sol et mur", "url": "https://www.florim.it"},
+
+  {"ref": "Unicolore — Bianco", "marque": "Casalgrande Padana", "gamme": "Unicolore", "matiere": "grès poreux", "couleur": "blanc", "format": "60x60", "finition": "mat", "usage": "sol intérieur/extérieur", "url": "https://www.casalgrandepadana.com"},
+  {"ref": "Granitogres — Grigio", "marque": "Casalgrande Padana", "gamme": "Granitogres", "matiere": "grès poreux", "couleur": "gris", "format": "60x60", "finition": "mat", "usage": "sol intérieur/extérieur", "url": "https://www.casalgrandepadana.com"},
+  {"ref": "Bios Ceramos — Avorio", "marque": "Casalgrande Padana", "gamme": "Bios Ceramos", "matiere": "grès poreux", "couleur": "beige", "format": "30x60", "finition": "mat", "usage": "sol intérieur/extérieur", "url": "https://www.casalgrandepadana.com"},
+  {"ref": "Metropol — Argento", "marque": "Casalgrande Padana", "gamme": "Metropol", "matiere": "grès poreux", "couleur": "gris", "format": "60x120", "finition": "mat", "usage": "sol et mur", "url": "https://www.casalgrandepadana.com"},
+
+  {"ref": "Fatti di Materia — Concrete Grey", "marque": "Iris Ceramica", "gamme": "Fatti di Materia", "matiere": "grès cérame", "couleur": "gris", "format": "60x120", "finition": "mat", "usage": "sol et mur", "url": "https://www.irisceramica.com"},
+  {"ref": "Limestone — Ivory", "marque": "Iris Ceramica", "gamme": "Limestone", "matiere": "grès cérame", "couleur": "beige", "format": "120x120", "finition": "mat", "usage": "sol et mur", "url": "https://www.irisceramica.com"},
+  {"ref": "Fabbrica — Bianco", "marque": "Iris Ceramica", "gamme": "Fabbrica", "matiere": "grès cérame", "couleur": "blanc", "format": "60x60", "finition": "mat", "usage": "sol et mur", "url": "https://www.irisceramica.com"},
+  {"ref": "Marmi Classici — Statuario", "marque": "Iris Ceramica", "gamme": "Marmi Classici", "matiere": "grès cérame", "couleur": "blanc veiné", "format": "120x260", "finition": "poli", "usage": "sol et mur", "url": "https://www.irisceramica.com"},
+
+  {"ref": "Realstone — Pietra di Vicenza", "marque": "Ragno", "gamme": "Realstone", "matiere": "grès cérame", "couleur": "gris clair", "format": "60x120", "finition": "mat", "usage": "sol et mur", "url": "https://www.ragno.it"},
+  {"ref": "Rewind — Terra", "marque": "Ragno", "gamme": "Rewind", "matiere": "grès cérame", "couleur": "terracotta", "format": "30x60", "finition": "mat", "usage": "sol et mur", "url": "https://www.ragno.it"},
+  {"ref": "Realline — Grey", "marque": "Ragno", "gamme": "Realline", "matiere": "grès cérame", "couleur": "gris", "format": "30x120", "finition": "structuré", "usage": "sol et mur", "url": "https://www.ragno.it"},
+
+  {"ref": "Origin — White", "marque": "Cerim", "gamme": "Origin", "matiere": "grès cérame", "couleur": "blanc", "format": "60x120", "finition": "mat", "usage": "sol et mur", "url": "https://www.cerim.it"},
+  {"ref": "Reved — Sand", "marque": "Cerim", "gamme": "Reved", "matiere": "grès cérame", "couleur": "beige", "format": "60x60", "finition": "mat", "usage": "sol et mur", "url": "https://www.cerim.it"},
+
+  {"ref": "Nolita — Gris", "marque": "Vives", "gamme": "Nolita", "matiere": "grès cérame", "couleur": "gris", "format": "59.8x59.8", "finition": "mat", "usage": "sol et mur", "url": "https://www.vivesceramica.com"},
+  {"ref": "Arien — Beige", "marque": "Vives", "gamme": "Arien", "matiere": "grès cérame", "couleur": "beige", "format": "59.6x119.3", "finition": "mat", "usage": "sol et mur", "url": "https://www.vivesceramica.com"},
+  {"ref": "Arcana Wood — Nogal", "marque": "Vives", "gamme": "Arcana Wood", "matiere": "grès cérame", "couleur": "brun", "format": "19.8x120", "finition": "mat", "usage": "sol et mur", "url": "https://www.vivesceramica.com"},
+
+  {"ref": "Coverlam — Marbre Blanc", "marque": "Grespania", "gamme": "Coverlam", "matiere": "grès cérame", "couleur": "blanc veiné", "format": "100x300", "finition": "poli", "usage": "sol et mur", "url": "https://www.grespania.com"},
+  {"ref": "Niigata — Ash", "marque": "Grespania", "gamme": "Niigata", "matiere": "grès cérame", "couleur": "gris clair", "format": "33.3x100", "finition": "mat", "usage": "mur", "url": "https://www.grespania.com"},
+  {"ref": "Campanula — White", "marque": "Grespania", "gamme": "Campanula", "matiere": "faïence", "couleur": "blanc", "format": "25x75", "finition": "brillant", "usage": "mur", "url": "https://www.grespania.com"},
+
+  {"ref": "Stuc — Blanca", "marque": "Saloni", "gamme": "Stuc", "matiere": "grès cérame", "couleur": "blanc", "format": "59.6x119.6", "finition": "mat", "usage": "sol et mur", "url": "https://www.saloni.com"},
+  {"ref": "Arles — Gris", "marque": "Saloni", "gamme": "Arles", "matiere": "grès cérame", "couleur": "gris", "format": "59.6x59.6", "finition": "mat", "usage": "sol et mur", "url": "https://www.saloni.com"},
+
+  {"ref": "Bluestone — Grey", "marque": "Tau", "gamme": "Bluestone", "matiere": "grès cérame", "couleur": "gris foncé", "format": "60x120", "finition": "lappato", "usage": "sol intérieur/extérieur", "url": "https://www.tauceramica.com"},
+  {"ref": "Kube — White", "marque": "Tau", "gamme": "Kube", "matiere": "grès cérame", "couleur": "blanc", "format": "59.6x59.6", "finition": "mat", "usage": "sol et mur", "url": "https://www.tauceramica.com"},
+
+  {"ref": "Perpetuo — Bright White", "marque": "Daltile", "gamme": "Perpetuo", "matiere": "grès cérame", "couleur": "blanc", "format": "30x60", "finition": "mat", "usage": "sol et mur", "url": "https://www.daltile.com"},
+  {"ref": "Beehive — Glossy White", "marque": "Daltile", "gamme": "Beehive", "matiere": "faïence", "couleur": "blanc", "format": "10x30", "finition": "brillant", "usage": "mur", "url": "https://www.daltile.com"},
+
+  {"ref": "Varity — Grey", "marque": "Villeroy & Boch", "gamme": "Varity", "matiere": "grès cérame", "couleur": "gris clair", "format": "60x60", "finition": "mat", "usage": "sol et mur", "url": "https://www.villeroy-boch.fr"},
+  {"ref": "Houston — Oak", "marque": "Villeroy & Boch", "gamme": "Houston", "matiere": "grès cérame", "couleur": "brun", "format": "20x120", "finition": "mat", "usage": "sol et mur", "url": "https://www.villeroy-boch.fr"},
+  {"ref": "Bernina — Bianco", "marque": "Villeroy & Boch", "gamme": "Bernina", "matiere": "grès cérame", "couleur": "blanc veiné", "format": "60x120", "finition": "poli", "usage": "sol et mur", "url": "https://www.villeroy-boch.fr"},
+
+  {"ref": "Slimtech — Bauxite", "marque": "Lea Ceramiche", "gamme": "Slimtech", "matiere": "grès cérame", "couleur": "terracotta", "format": "100x300", "finition": "mat", "usage": "sol et mur", "url": "https://www.leacieramiche.it"},
+  {"ref": "Basaltina Stone Project — Sabbiata", "marque": "Lea Ceramiche", "gamme": "Basaltina Stone Project", "matiere": "grès cérame", "couleur": "gris foncé", "format": "60x120", "finition": "structuré", "usage": "sol intérieur/extérieur", "url": "https://www.leacieramiche.it"},
+
+  {"ref": "Stone Awards — Grey", "marque": "Refin", "gamme": "Stone Awards", "matiere": "grès cérame", "couleur": "gris", "format": "60x120", "finition": "mat", "usage": "sol et mur", "url": "https://www.refin.com"},
+  {"ref": "Total White — Lappato", "marque": "Refin", "gamme": "Total White", "matiere": "grès cérame", "couleur": "blanc", "format": "60x60", "finition": "lappato", "usage": "sol et mur", "url": "https://www.refin.com"},
+
+  {"ref": "The Morphosis — Ivory", "marque": "Panaria", "gamme": "The Morphosis", "matiere": "grès cérame", "couleur": "beige", "format": "120x120", "finition": "mat", "usage": "sol et mur", "url": "https://www.panariagroup.it"},
+  {"ref": "Terra Mater — Tierra", "marque": "Panaria", "gamme": "Terra Mater", "matiere": "grès cérame", "couleur": "terracotta", "format": "60x60", "finition": "mat", "usage": "sol et mur", "url": "https://www.panariagroup.it"},
+
+  {"ref": "Marmi Maximum — Noir St. Laurent", "marque": "Florim", "gamme": "Marmi Maximum", "matiere": "grès cérame", "couleur": "noir", "format": "160x320", "finition": "poli", "usage": "sol et mur", "url": "https://www.florim.it"},
+  {"ref": "Marvel — Noir Desir", "marque": "Atlas Concorde", "gamme": "Marvel", "matiere": "grès cérame", "couleur": "noir", "format": "120x120", "finition": "lappato", "usage": "sol et mur", "url": "https://www.atlasconcorde.com"},
+  {"ref": "Grande Marble Look — Noir Savoie", "marque": "Marazzi", "gamme": "Grande Marble Look", "matiere": "grès cérame", "couleur": "noir", "format": "120x260", "finition": "poli", "usage": "sol et mur", "url": "https://www.marazzi.fr"},
+  {"ref": "Cotsmore — Green", "marque": "Grespania", "gamme": "Cotsmore", "matiere": "grès cérame", "couleur": "vert", "format": "75x75", "finition": "mat", "usage": "sol et mur", "url": "https://www.grespania.com"},
+  {"ref": "Terraviva — Ocra", "marque": "Cerim", "gamme": "Terraviva", "matiere": "grès cérame", "couleur": "terracotta", "format": "60x120", "finition": "mat", "usage": "sol et mur", "url": "https://www.cerim.it"},
+  {"ref": "Patchwood — Multi", "marque": "Vives", "gamme": "Patchwood", "matiere": "grès cérame", "couleur": "multicolore", "format": "19.8x120", "finition": "mat", "usage": "sol et mur", "url": "https://www.vivesceramica.com"}
+]
