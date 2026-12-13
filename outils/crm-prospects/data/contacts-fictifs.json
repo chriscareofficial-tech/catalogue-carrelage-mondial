@@ -1,0 +1,68 @@
+[
+  {
+    "type": "prospect",
+    "statut": "nouveau",
+    "societe": "Test SARL Bâti Sud (FICTIF)",
+    "contact": "Karim Haddad",
+    "pays": "France",
+    "produit": "Carrelage grès cérame",
+    "email": "contact@testbatisud.example",
+    "telephone": "+33 6 00 00 00 01",
+    "notes": "Prospect issu du salon fictif de Marseille. Demande de catalogue à préparer."
+  },
+  {
+    "type": "prospect",
+    "statut": "negociation",
+    "societe": "Atlas Import DEMO (FICTIF)",
+    "contact": "Sofia Bennani",
+    "pays": "Maroc",
+    "produit": "Matériaux de construction",
+    "email": "sofia@atlasdemo.example",
+    "telephone": "+212 6 00 00 00 02",
+    "notes": "Négociation sur un conteneur test. Remise visée : 8 %."
+  },
+  {
+    "type": "partenaire",
+    "statut": "gagne",
+    "societe": "LogiTrans Europe DEMO (FICTIF)",
+    "contact": "Marc Delaunay",
+    "pays": "France",
+    "produit": "Transport et logistique",
+    "email": "marc@logitransdemo.example",
+    "telephone": "+33 6 00 00 00 03",
+    "notes": "Partenaire logistique fictif pour les tests de routes maritimes."
+  },
+  {
+    "type": "fournisseur",
+    "statut": "contacte",
+    "societe": "Ceramica del Sur DEMO (FICTIF)",
+    "contact": "Lucia Ortega",
+    "pays": "Espagne",
+    "produit": "Carrelage 60x60",
+    "email": "lucia@ceramicasur.example",
+    "telephone": "+34 600 00 00 04",
+    "notes": "Devis fournisseur fictif : 6,50 €/m² départ usine, 4 semaines de délai."
+  },
+  {
+    "type": "client",
+    "statut": "gagne",
+    "societe": "Groupe Immobilier Nord DEMO (FICTIF)",
+    "contact": "Émilie Roche",
+    "pays": "France",
+    "produit": "Revêtements sols et murs",
+    "email": "emilie@ginorddemo.example",
+    "telephone": "+33 6 00 00 00 05",
+    "notes": "Client fictif de référence pour les tests de simulateur de rentabilité."
+  },
+  {
+    "type": "prospect",
+    "statut": "perdu",
+    "societe": "Distrib Afrique Ouest DEMO (FICTIF)",
+    "contact": "Amadou Diallo",
+    "pays": "Sénégal",
+    "produit": "Matériaux importés",
+    "email": "amadou@daodemo.example",
+    "telephone": "+221 77 000 00 06",
+    "notes": "Perdu en 2025 sur le prix. À relancer si les conditions de fret baissent."
+  }
+]

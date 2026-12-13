@@ -63,4 +63,12 @@ sw.js                 Service worker (mode hors ligne)
 manifest.webmanifest  Manifest PWA (installation)
 data/tiles.json       Catalogue de références
 icons/icon.svg        Icône de l'application
+outils/               Outils internes H&C (CRM, simulateur…)
 ```
+
+## Outils internes H&C
+
+Les outils internes H&C Paris / H&C Trading (gestion des prospects et
+partenaires, simulateur de rentabilité Trading…) sont documentés dans
+[`outils/README.md`](outils/README.md), avec leur historique de versions dans
+[`outils/CHANGELOG.md`](outils/CHANGELOG.md).

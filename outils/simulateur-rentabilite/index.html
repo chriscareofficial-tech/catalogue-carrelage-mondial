@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>H&C — Simulateur de rentabilité Trading</title>
+  <meta name="description" content="Simulateur de rentabilité des opérations d'import-export H&C Trading : coûts, marges, seuil de rentabilité.">
+  <meta name="theme-color" content="#0b0b0d">
+  <link rel="stylesheet" href="../assets/theme.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header-top">
+      <div>
+        <h1 class="logo">H&amp;C <span>Trading</span> — Simulateur</h1>
+        <p class="sous-titre">Rentabilité d'une opération d'import-export (coûts, marges, seuil de rentabilité)</p>
+      </div>
+      <span class="badge-bande">Calculs locaux · Aucun serveur</span>
+    </div>
+  </header>
+
+  <main>
+    <div id="message" class="message" hidden></div>
+
+    <section class="section">
+      <h2>Hypothèses de l'opération</h2>
+      <div class="grid-2">
+        <div>
+          <label for="p-quantite">Quantité (unités, ex. m²)</label>
+          <input id="p-quantite" type="number" min="0" step="1" value="1000">
+        </div>
+        <div>
+          <label for="p-achat">Prix d'achat unitaire (€/u)</label>
+          <input id="p-achat" type="number" min="0" step="0.01" value="6.50">
+        </div>
+        <div>
+          <label for="p-fret">Fret unitaire (€/u)</label>
+          <input id="p-fret" type="number" min="0" step="0.01" value="0.90">
+        </div>
+        <div>
+          <label for="p-assurance">Assurance (% de la valeur d'achat)</label>
+          <input id="p-assurance" type="number" min="0" max="100" step="0.1" value="0.5">
+        </div>
+        <div>
+          <label for="p-douane">Droits de douane (% de la valeur en douane)</label>
+          <input id="p-douane" type="number" min="0" max="100" step="0.1" value="5">
+        </div>
+        <div>
+          <label for="p-dedouanement">Frais de dédouanement (€, fixe)</label>
+          <input id="p-dedouanement" type="number" min="0" step="10" value="350">
+        </div>
+        <div>
+          <label for="p-transport">Transport intérieur (€, fixe)</label>
+          <input id="p-transport" type="number" min="0" step="10" value="250">
+        </div>
+        <div>
+          <label for="p-autres">Autres frais fixes (€)</label>
+          <input id="p-autres" type="number" min="0" step="10" value="100">
+        </div>
+        <div>
+          <label for="p-pv">Prix de vente unitaire (€/u)</label>
+          <input id="p-pv" type="number" min="0" step="0.01" value="10.00">
+        </div>
+        <div>
+          <label for="p-remise">Remise client (%)</label>
+          <input id="p-remise" type="number" min="0" max="100" step="0.5" value="5">
+        </div>
+      </div>
+      <div class="toolbar" style="margin-top:12px">
+        <button class="btn" id="btn-simuler">Simuler</button>
+        <button class="btn btn-secondaire" data-scenario="reference">Scénario de référence</button>
+        <button class="btn btn-secondaire" data-scenario="pessimiste">Scénario pessimiste</button>
+        <button class="btn btn-secondaire" data-scenario="optimiste">Scénario optimiste</button>
+        <button class="btn btn-secondaire" id="btn-reset">Réinitialiser</button>
+      </div>
+      <p class="sous-titre">Valeur en douane = achat + fret + assurance. Les droits de douane s'appliquent à la valeur en douane. Les frais de dédouanement, le transport intérieur et les autres frais sont des coûts fixes de l'opération.</p>
+    </section>
+
+    <section class="section" id="section-resultats" hidden>
+      <h2>Résultats</h2>
+      <div class="stat-grid" id="stats-resultats"></div>
+    </section>
+
+    <section class="section" id="section-detail" hidden>
+      <h2>Détail des coûts</h2>
+      <div class="grid-2">
+        <div>
+          <h2 style="font-size:0.85rem">Coût de revient unitaire</h2>
+          <div id="detail-cvu"></div>
+        </div>
+        <div>
+          <h2 style="font-size:0.85rem">Compte de résultat de l'opération</h2>
+          <div id="detail-resultat"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Historique des simulations (données locales)</h2>
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr>
+              <th>Date</th>
+              <th>Libellé</th>
+              <th>Qté</th>
+              <th>PV net/u</th>
+              <th>Coût revient/u</th>
+              <th>Résultat</th>
+              <th>Seuil (u)</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="tbody-historique"></tbody>
+        </table>
+      </div>
+      <div class="toolbar" style="margin-top:12px">
+        <input id="h-libelle" type="text" maxlength="80" placeholder="Libellé de l'opération (ex. « Conteneur test — client fictif »)">
+        <button class="btn btn-secondaire" id="btn-archiver">Archiver la simulation courante</button>
+        <button class="btn btn-danger" id="btn-vider-historique">Vider l'historique</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>H&C Paris · H&amp;C Trading — outil interne v1.0.0 · charte noir et or · <a href="../crm-prospects/">CRM prospects &amp; partenaires</a></footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
