@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>H&C — Gestion des prospects et partenaires</title>
+  <meta name="description" content="Outil interne H&C Paris / H&C Trading : suivi des prospects, partenaires, fournisseurs et clients.">
+  <meta name="theme-color" content="#0b0b0d">
+  <link rel="stylesheet" href="../assets/theme.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header-top">
+      <div>
+        <h1 class="logo">H&amp;C <span>CRM</span></h1>
+        <p class="sous-titre">Gestion des prospects et partenaires — H&amp;C Paris / H&amp;C Trading</p>
+      </div>
+      <span class="badge-bande">Données locales · Aucun serveur</span>
+    </div>
+  </header>
+
+  <main>
+    <div id="message" class="message" hidden></div>
+
+    <section class="section">
+      <h2>Vue d'ensemble</h2>
+      <div class="stat-grid" id="stats"></div>
+    </section>
+
+    <section class="section">
+      <h2 id="form-titre">Nouveau contact</h2>
+      <form id="form-contact">
+        <input type="hidden" id="f-id">
+        <div class="grid-2">
+          <div>
+            <label for="f-type">Type</label>
+            <select id="f-type" required>
+              <option value="prospect">Prospect</option>
+              <option value="partenaire">Partenaire</option>
+              <option value="fournisseur">Fournisseur</option>
+              <option value="client">Client</option>
+            </select>
+          </div>
+          <div>
+            <label for="f-statut">Statut</label>
+            <select id="f-statut" required>
+              <option value="nouveau">Nouveau</option>
+              <option value="contacte">Contacté</option>
+              <option value="negociation">Négociation</option>
+              <option value="gagne">Gagné</option>
+              <option value="perdu">Perdu</option>
+            </select>
+          </div>
+          <div>
+            <label for="f-societe">Société *</label>
+            <input id="f-societe" required maxlength="120" placeholder="Nom de la société">
+          </div>
+          <div>
+            <label for="f-contact">Interlocuteur</label>
+            <input id="f-contact" maxlength="120" placeholder="Nom du contact">
+          </div>
+          <div>
+            <label for="f-pays">Pays</label>
+            <input id="f-pays" maxlength="60" placeholder="France, Maroc…">
+          </div>
+          <div>
+            <label for="f-produit">Produit / activité</label>
+            <input id="f-produit" maxlength="120" placeholder="Carrelage, matériaux…">
+          </div>
+          <div>
+            <label for="f-email">E-mail</label>
+            <input id="f-email" type="email" maxlength="160" placeholder="contact@societe.com">
+          </div>
+          <div>
+            <label for="f-telephone">Téléphone</label>
+            <input id="f-telephone" maxlength="40" placeholder="+33 …">
+          </div>
+        </div>
+        <p><label for="f-notes">Notes</label>
+        <textarea id="f-notes" maxlength="2000" placeholder="Historique, conditions, prochaine action…"></textarea></p>
+        <div class="toolbar">
+          <button type="submit" class="btn" id="btn-enregistrer">Enregistrer</button>
+          <button type="button" class="btn btn-secondaire" id="btn-annuler" hidden>Annuler la modification</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="section">
+      <h2>Répertoire</h2>
+      <div class="toolbar">
+        <input id="recherche" type="search" placeholder="Rechercher société, contact, pays…" aria-label="Rechercher">
+        <select id="filtre-type" aria-label="Filtrer par type">
+          <option value="">Tous les types</option>
+          <option value="prospect">Prospects</option>
+          <option value="partenaire">Partenaires</option>
+          <option value="fournisseur">Fournisseurs</option>
+          <option value="client">Clients</option>
+        </select>
+        <select id="filtre-statut" aria-label="Filtrer par statut">
+          <option value="">Tous les statuts</option>
+          <option value="nouveau">Nouveau</option>
+          <option value="contacte">Contacté</option>
+          <option value="negociation">Négociation</option>
+          <option value="gagne">Gagné</option>
+          <option value="perdu">Perdu</option>
+        </select>
+      </div>
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr>
+              <th>Société</th>
+              <th>Type</th>
+              <th>Statut</th>
+              <th>Contact</th>
+              <th>Pays</th>
+              <th>Produit</th>
+              <th>Coordonnées</th>
+              <th>MAJ</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="tbody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Données</h2>
+      <div class="toolbar">
+        <button class="btn btn-secondaire" id="btn-export-json">Exporter JSON</button>
+        <button class="btn btn-secondaire" id="btn-export-csv">Exporter CSV</button>
+        <input type="file" id="import-json" accept="application/json,.json" hidden>
+        <button class="btn btn-secondaire" id="btn-import">Importer JSON</button>
+        <button class="btn btn-secondaire" id="btn-charger-fictifs">Charger les données fictives</button>
+        <button class="btn btn-danger" id="btn-vider">Vider</button>
+      </div>
+      <p class="sous-titre">Les données sont enregistrées dans ce navigateur (localStorage) et n'en sortent que lorsque vous exportez un fichier. Les données fictives servent aux tests et doivent être supprimées avant tout usage réel.</p>
+    </section>
+  </main>
+
+  <footer>H&C Paris · H&amp;C Trading — outil interne v1.0.0 · charte noir et or</footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
